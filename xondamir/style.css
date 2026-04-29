@@ -1,0 +1,63 @@
+
+button{
+    border-radius: 12px;
+    font-size: 17px;
+    color: aqua;
+    background-color: red;
+    margin-top: 20px;
+    margin-left: 85px;
+}
+.first{
+    background-color: aqua;
+    width: 250px;
+    height: auto;
+    border-radius: 18px;
+}
+.first h2{
+    color: brown;
+    text-align: center;
+    font-size: 30px;
+}
+.table{
+    border: none;
+    color: brown;
+    padding: 20px;
+}
+.table-container {
+    max-width: 800px;
+    margin: auto;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+
+
+thead {
+    background: linear-gradient(45deg, #4CAF50, #2E7D32);
+    color: white;
+}
+
+thead th {
+    padding: 15px;
+    text-align: left;
+    font-size: 16px;
+}
+
+tbody tr {
+    transition: 0.3s;
+}
+
+tbody tr:nth-child(even) {
+    background: #f9f9f9;
+}
+
+tbody tr:hover {
+    background: #e8f5e9;
+}
+
+td {
+    padding: 14px;
+    border-bottom: 1px solid #ddd;
+}
